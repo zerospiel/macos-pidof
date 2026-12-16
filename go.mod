@@ -2,4 +2,4 @@ module github.com/zerospiel/pidof
 
 go 1.26.1
 
-require golang.org/x/sys v0.50.0
+require golang.org/x/sys v0.51.0
